@@ -1,8 +1,8 @@
 # PriceProof - Black Friday deals, checked and labelled honestly
 
-[![Competition](https://make.fun/api/competitions/black-friday-deal-finder-01/badge.svg)](https://make.fun/competitions/black-friday-deal-finder-01)
-[![Rank](https://make.fun/api/badges/rank.svg?repo=leoether/black-friday-deal-finder-01-v4)](https://make.fun/competitions/black-friday-deal-finder-01)
-[![Reward](https://make.fun/api/badges/reward.svg?repo=leoether/black-friday-deal-finder-01-v4)](https://make.fun/competitions/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/leoether/black-friday-deal-finder-01-v4/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/leoether/black-friday-deal-finder-01-v4/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 PriceProof is a Black Friday deal finder that does the sceptical part
 for you. Every card shows the product, the store, the sale price, the
